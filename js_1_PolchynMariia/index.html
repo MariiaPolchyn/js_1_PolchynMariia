@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+    <h1>Test</h1>
+    <label class="field-label" for="pairInput">Name/Value Pair</label>
+    <div class="container">
+<input id="pairInput" type="text" placeholder="Name=Value">
+    <button id="button-add">Add</button>
+    </div>
+    <div class="feedback"></div>
+    <div class="list-container">
+        <div class="list-wrapper">
+            <span class="field-label" id="listLabel">Name/Value Pair List</span>
+            <ul id="pairList" aria-labelledby="listLabel"></ul>
+        </div>
+        <div class="actions">
+            <button id="sortByName" type="button">Sort by Name</button>
+            <button id="sortByValue" type="button">Sort by Value</button>
+            <button id="delete-button" type="button">Delete</button>
+        </div>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
